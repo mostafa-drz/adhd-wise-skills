@@ -18,7 +18,7 @@ they do the first step with you instead of just giving advice.
 
 **Want more?** The full [ADHD Wise Kit](https://www.adhdwiseai.com/toolkit?utm_source=github&utm_medium=readme&utm_campaign=free_skills) has ten skills for what piles up quietly:
 the inbox you avoid, bills and renewals, getting back on track after a break, and plans that
-fit the real day. $29 founding price until Nov 30 ($39 after), one payment, 30-day refund.
+fit the real day. One payment, no subscription, 30-day refund.
 
 ## Install (about 2 minutes)
 
