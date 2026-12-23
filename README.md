@@ -22,7 +22,7 @@ fit the real day. One payment, no subscription, 30-day refund.
 
 ## Install (about 2 minutes)
 
-**Claude Desktop, claude.ai or Cowork** (Pro plan or higher)
+**Claude Desktop, claude.ai or Cowork** (any plan, Free included; [Anthropic help center](https://support.claude.com/en/articles/13837440-use-plugins-in-claude))
 
 1. In Claude, open **Customize → Plugins → Add → Add marketplace**.
 2. Enter `mostafa-drz/adhd-wise-skills` and install **ADHD Wise (free)**.
